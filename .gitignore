@@ -1,0 +1,7 @@
+current-global-settings.css
+server.out.log
+server.err.log
+mikeangeloveres.zip
+*.zip
+.DS_Store
+Thumbs.db
